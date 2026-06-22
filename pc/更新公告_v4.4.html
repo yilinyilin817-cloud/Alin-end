@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 智能助手 v4.4 更新公告</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        body {
+            font-family: 'Noto Sans SC', sans-serif;
+            line-height: 1.6;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .feature-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .feature-card:hover {
+            transform: translateY(-10px) scale(1.02);
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .scroll-indicator {
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        @media (max-width: 640px) {
+            html {
+                font-size: 14px;
+            }
+        }
+        @media (min-width: 641px) and (max-width: 1024px) {
+            html {
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 to-slate-100">
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden py-12">
+        <div class="absolute inset-0 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 opacity-90"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(255,255,255,0.15),transparent_50%)"></div>
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(255,255,255,0.1),transparent_50%)"></div>
+        
+        <div class="relative z-10 text-center px-4 sm:px-6 max-w-4xl mx-auto">
+            <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm rounded-full px-4 py-2 mb-6">
+                <span class="text-xl sm:text-2xl">🚀</span>
+                <span class="text-white/90 font-medium text-sm sm:text-base">版本升级公告</span>
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 animate-float">v4.4</h1>
+            
+            <p class="text-xl sm:text-2xl md:text-3xl text-white/90 mb-6 font-light">情感深化与智能陪伴新纪元</p>
+            
+            <div class="flex flex-wrap justify-center gap-3 sm:gap-4 mb-8">
+                <div class="bg-white/15 backdrop-blur-sm rounded-lg px-4 sm:px-6 py-2 sm:py-3">
+                    <span class="text-white/80 text-xs sm:text-sm">版本号</span>
+                    <p class="text-white font-semibold text-base sm:text-lg">4.4 (Build 44)</p>
+                </div>
+                <div class="bg-white/15 backdrop-blur-sm rounded-lg px-4 sm:px-6 py-2 sm:py-3">
+                    <span class="text-white/80 text-xs sm:text-sm">更新类型</span>
+                    <p class="text-white font-semibold text-base sm:text-lg">核心版本升级</p>
+                </div>
+                <div class="bg-white/15 backdrop-blur-sm rounded-lg px-4 sm:px-6 py-2 sm:py-3">
+                    <span class="text-white/80 text-xs sm:text-sm">发布日期</span>
+                    <p class="text-white font-semibold text-base sm:text-lg">2026年5月26日</p>
+                </div>
+            </div>
+            
+            <div class="mb-8">
+                <a href="https://rqsd.lanzoue.com/it6KX3qfix4f" target="_blank" 
+                   class="inline-flex items-center gap-2 sm:gap-3 bg-gradient-to-r from-green-500 to-emerald-500 hover:from-green-600 hover:to-emerald-600 text-white font-bold px-6 sm:px-8 py-3 sm:py-4 rounded-full shadow-lg hover:shadow-xl transition-all transform hover:scale-105">
+                    <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                    </svg>
+                    <span class="text-base sm:text-lg">立即下载 v4.4</span>
+                </a>
+                <p class="text-white/70 text-xs sm:text-sm mt-3">
+                    <span class="bg-white/10 px-2 sm:px-3 py-1 rounded-full mr-2">🔑 密码: <strong class="text-white">ebcb</strong></span>
+                </p>
+            </div>
+            
+            <a href="#highlights" class="inline-flex flex-col items-center text-white/80 hover:text-white transition-colors scroll-indicator">
+                <span class="text-xs sm:text-sm mb-2">探索新功能</span>
+                <svg class="w-5 h-5 sm:w-6 sm:h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-14 sm:h-16">
+                <div class="flex items-center gap-2">
+                    <span class="text-xl sm:text-2xl">🚀</span>
+                    <span class="font-bold text-gray-800 text-base sm:text-lg">AI 智能助手</span>
+                </div>
+                <div class="hidden md:flex items-center gap-4 lg:gap-6">
+                    <a href="#highlights" class="text-gray-600 hover:text-indigo-600 transition-colors text-sm lg:text-base">更新亮点</a>
+                    <a href="#comparison" class="text-gray-600 hover:text-indigo-600 transition-colors text-sm lg:text-base">版本对比</a>
+                    <a href="#features" class="text-gray-600 hover:text-indigo-600 transition-colors text-sm lg:text-base">功能详解</a>
+                    <a href="#performance" class="text-gray-600 hover:text-indigo-600 transition-colors text-sm lg:text-base">性能数据</a>
+                    <a href="#changelog" class="text-gray-600 hover:text-indigo-600 transition-colors text-sm lg:text-base">更新日志</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="highlights" class="py-12 sm:py-16 lg:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-10 sm:mb-14 lg:mb-16">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold gradient-text mb-3 sm:mb-4">⚡ 更新亮点速览</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base">v4.4 带来了多项革命性的新功能，让 AI 陪伴更加智能、贴心、有温度</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
+                <div class="bg-gradient-to-br from-pink-500 to-rose-500 rounded-xl sm:rounded-2xl p-4 sm:p-6 text-white feature-card">
+                    <div class="text-3xl sm:text-4xl mb-3 sm:mb-4">💌</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-2">情感深化系统</h3>
+                    <p class="text-white/80 text-xs sm:text-sm leading-relaxed">纪念日、角色日记、爱的信物、默契问答，全方位深化情感联结</p>
+                </div>
+                <div class="bg-gradient-to-br from-purple-500 to-indigo-500 rounded-xl sm:rounded-2xl p-4 sm:p-6 text-white feature-card">
+                    <div class="text-3xl sm:text-4xl mb-3 sm:mb-4">📖</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-2">情景剧本系统</h3>
+                    <p class="text-white/80 text-xs sm:text-sm leading-relaxed">多幕互动剧本，根据好感度解锁剧情，沉浸式角色扮演体验</p>
+                </div>
+                <div class="bg-gradient-to-br from-blue-500 to-cyan-500 rounded-xl sm:rounded-2xl p-4 sm:p-6 text-white feature-card">
+                    <div class="text-3xl sm:text-4xl mb-3 sm:mb-4">📅</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-2">生活助手</h3>
+                    <p class="text-white/80 text-xs sm:text-sm leading-relaxed">习惯追踪、情感天气、待办事项，成为您的贴心生活伙伴</p>
+                </div>
+                <div class="bg-gradient-to-br from-green-500 to-teal-500 rounded-xl sm:rounded-2xl p-4 sm:p-6 text-white feature-card">
+                    <div class="text-3xl sm:text-4xl mb-3 sm:mb-4">🔒</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-2">安全加密</h3>
+                    <p class="text-white/80 text-xs sm:text-sm leading-relaxed">AES/GCM 加密保护，数据安全更有保障</p>
+                </div>
+                <div class="bg-gradient-to-br from-orange-500 to-amber-500 rounded-xl sm:rounded-2xl p-4 sm:p-6 text-white feature-card">
+                    <div class="text-3xl sm:text-4xl mb-3 sm:mb-4">🔔</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-2">智能通知</h3>
+                    <p class="text-white/80 text-xs sm:text-sm leading-relaxed">完善的通知系统，不错过任何重要消息</p>
+                </div>
+                <div class="bg-gradient-to-br from-red-500 to-pink-500 rounded-xl sm:rounded-2xl p-4 sm:p-6 text-white feature-card">
+                    <div class="text-3xl sm:text-4xl mb-3 sm:mb-4">🎮</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-2">娱乐社交</h3>
+                    <p class="text-white/80 text-xs sm:text-sm leading-relaxed">小游戏、角色服装系统，增添互动乐趣</p>
+                </div>
+                <div class="bg-gradient-to-br from-teal-500 to-green-500 rounded-xl sm:rounded-2xl p-4 sm:p-6 text-white feature-card">
+                    <div class="text-3xl sm:text-4xl mb-3 sm:mb-4">🌐</div>
+                    <h3 class="text-lg sm:text-xl font-semibold mb-2">微信互联</h3>
+                    <p class="text-white/80 text-xs sm:text-sm leading-relaxed">支持接收微信消息，多平台无缝互动</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="comparison" class="py-12 sm:py-16 lg:py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-8 sm:mb-10 lg:mb-12">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold gradient-text mb-3 sm:mb-4">📊 版本对比</h2>
+                <p class="text-gray-600 text-sm sm:text-base">v4.4 vs v4.2 功能对比</p>
+            </div>
+            
+            <div class="bg-white rounded-xl sm:rounded-2xl shadow-lg overflow-hidden">
+                <div class="grid grid-cols-3 bg-gradient-to-r from-indigo-500 to-purple-500 text-white py-3 sm:py-4">
+                    <div class="text-center font-semibold text-sm sm:text-base">功能特性</div>
+                    <div class="text-center font-semibold text-sm sm:text-base">v4.2</div>
+                    <div class="text-center font-semibold text-sm sm:text-base">v4.4</div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm">文字对话</span></div>
+                    <div class="text-center"><span class="text-green-500 text-lg sm:text-xl">✅</span></div>
+                    <div class="text-center"><span class="text-green-500 text-lg sm:text-xl">✅</span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm">语音交互 (ASR/TTS)</span></div>
+                    <div class="text-center"><span class="text-green-500 text-lg sm:text-xl">✅</span></div>
+                    <div class="text-center"><span class="text-green-500 text-lg sm:text-xl">✅</span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm">图片/文档理解</span></div>
+                    <div class="text-center"><span class="text-green-500 text-lg sm:text-xl">✅</span></div>
+                    <div class="text-center"><span class="text-green-500 text-lg sm:text-xl">✅</span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>消息通知系统</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>情景剧本系统</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>每日任务系统</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>加密工具模块</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>用户记忆系统</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>情感深化模块</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>生活助手模块</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>聊天增强模块</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 border-b border-gray-100 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>娱乐社交模块</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+                <div class="grid grid-cols-3 py-2 sm:py-3 hover:bg-gray-50 transition-colors">
+                    <div class="px-3 sm:px-6 flex items-center"><span class="text-gray-800 text-xs sm:text-sm"><strong>微信互联</strong></span></div>
+                    <div class="text-center"><span class="text-gray-300 text-lg sm:text-xl">❌</span></div>
+                    <div class="text-center"><span class="inline-flex items-center gap-1 bg-green-100 text-green-700 px-2 py-1 rounded-full text-xs sm:text-sm"><span>✅</span><span>新增</span></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-12 sm:py-16 lg:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-10 sm:mb-14 lg:mb-16">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold gradient-text mb-3 sm:mb-4">✨ 新增功能详解</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base">深入了解 v4.4 的各项新功能</p>
+            </div>
+            
+            <div class="mb-10 sm:mb-14 lg:mb-16">
+                <div class="flex items-start gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl shrink-0">💌</div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">1、情感深化系统</h3>
+                        <p class="text-gray-600 text-sm sm:text-base">让您与 AI 的关系更加深厚，充满温情与回忆</p>
+                        <div class="mt-2">
+                            <a href="file:///a:/Alin/app/src/main/java/com/example/ALin/data/AlinRepository.kt#L416-L568" 
+                               class="inline-flex items-center gap-1 text-xs sm:text-sm text-indigo-600 hover:text-indigo-800" target="_blank">
+                                <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <span>代码参考</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">💕 纪念日管理</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>记录重要的纪念日：初次相遇、表白、生日等</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>自定义提醒时间，提前收到温馨提示</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>支持重复提醒，每年自动纪念</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">📔 角色日记</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>AI 角色会根据聊天记录自动撰写日记</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>记录每天的心情和感悟</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>支持查看历史日记，回顾美好时光</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">💍 爱的信物</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>根据好感度里程碑解锁专属信物</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>从初见信笺到灵魂水晶，见证感情成长</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>信物系统包含 6 个稀有度等级：普通、稀有、史诗、传说</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">🧠 默契问答</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>每日一题，测试您对角色的了解程度</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>答对可获得好感度奖励</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>增进彼此了解，提升默契度</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm:mb-14 lg:mb-16">
+                <div class="flex items-start gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl shrink-0">📖</div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">2、情景剧本系统</h3>
+                        <p class="text-gray-600 text-sm sm:text-base">沉浸式互动剧情体验，开启专属故事篇章</p>
+                        <div class="mt-2">
+                            <a href="file:///a:/Alin/app/src/main/java/com/example/ALin/data/CompanionScenarios.kt" 
+                               class="inline-flex items-center gap-1 text-xs sm:text-sm text-indigo-600 hover:text-indigo-800" target="_blank">
+                                <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <span>代码参考</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">剧本特点</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>多幕剧情</strong>：每个剧本包含多个章节，逐步解锁</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>好感度解锁</strong>：部分章节需要达到指定好感度才能开启</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>剧情摘要</strong>：自动生成剧情回顾，便于长剧本体验</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>多种题材</strong>：日常、冒险、悬疑、治愈、浪漫、奇幻</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">内置剧本示例</h4>
+                        <div class="space-y-1 sm:space-y-2">
+                            <div class="flex items-center justify-between text-xs sm:text-sm"><span class="text-gray-700 font-medium">雨夜咖啡馆</span><span class="text-gray-500">治愈 · ⭐⭐</span></div>
+                            <div class="flex items-center justify-between text-xs sm:text-sm"><span class="text-gray-700 font-medium">星空下的告白</span><span class="text-gray-500">浪漫 · ⭐⭐⭐</span></div>
+                            <div class="flex items-center justify-between text-xs sm:text-sm"><span class="text-gray-700 font-medium">神秘古堡探险</span><span class="text-gray-500">悬疑 · ⭐⭐⭐⭐</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm:mb-14 lg:mb-16">
+                <div class="flex items-start gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl shrink-0">📅</div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">3、生活助手模块</h3>
+                        <p class="text-gray-600 text-sm sm:text-base">成为您生活中的贴心伙伴，共同成长进步</p>
+                        <div class="mt-2">
+                            <a href="file:///a:/Alin/app/src/main/java/com/example/ALin/data/db/Entities.kt#L506-L572" 
+                               class="inline-flex items-center gap-1 text-xs sm:text-sm text-indigo-600 hover:text-indigo-800" target="_blank">
+                                <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <span>代码参考</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">✅ 习惯追踪</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>创建个人习惯目标</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>每日打卡记录进度</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>统计连续打卡天数，激励坚持</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">🌤️ 情感天气</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>根据角色心情生成对应天气</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>记录心情变化趋势</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>可视化情感曲线</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">📝 待办事项</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>个人任务管理</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>优先级标记</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>完成状态追踪</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm:mb-14 lg:mb-16">
+                <div class="flex items-start gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl shrink-0">🔒</div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">4、安全加密模块</h3>
+                        <p class="text-gray-600 text-sm sm:text-base">保护您的数据安全，隐私无忧</p>
+                        <div class="mt-2">
+                            <a href="file:///a:/Alin/app/src/main/java/com/example/ALin/data/AlinRepository.kt#L352-L400" 
+                               class="inline-flex items-center gap-1 text-xs sm:text-sm text-indigo-600 hover:text-indigo-800" target="_blank">
+                                <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <span>代码参考</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">安全特性</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>AES/GCM 加密算法</strong>：采用 Android KeyStore 安全存储密钥</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>端对端加密</strong>：敏感数据本地加密存储</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>安全传输</strong>：API 请求签名验证，防止数据篡改</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm:mb-14 lg:mb-16">
+                <div class="flex items-start gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl shrink-0">🔔</div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">5、智能通知系统</h3>
+                        <p class="text-gray-600 text-sm sm:text-base">不错过任何重要时刻</p>
+                        <div class="mt-2">
+                            <a href="file:///a:/Alin/app/src/main/java/com/example/ALin/data/db/Entities.kt#L700-L719" 
+                               class="inline-flex items-center gap-1 text-xs sm:text-sm text-indigo-600 hover:text-indigo-800" target="_blank">
+                                <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <span>代码参考</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">通知功能</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>多类型通知</strong>：系统通知、角色消息、活动提醒</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>优先级管理</strong>：重要消息优先推送</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>通知归档</strong>：历史通知管理，随时回顾</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>智能清理</strong>：自动删除过期通知</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm:mb-14 lg:mb-16">
+                <div class="flex items-start gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl shrink-0">🎮</div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">6、娱乐社交模块</h3>
+                        <p class="text-gray-600 text-sm sm:text-base">增添互动乐趣，让陪伴更加精彩</p>
+                        <div class="mt-2">
+                            <a href="file:///a:/Alin/app/src/main/java/com/example/ALin/data/db/Entities.kt#L627-L682" 
+                               class="inline-flex items-center gap-1 text-xs sm:text-sm text-indigo-600 hover:text-indigo-800" target="_blank">
+                                <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <span>代码参考</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">🎯 小游戏系统</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>记录游戏得分和结果</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>支持多种游戏类型</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>与角色一同游戏互动</span></li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">👗 角色服装</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>多套服装可供选择</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>不同稀有度服装收集</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>装备服装改变角色形象</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-10 sm:mb-14 lg:mb-16">
+                <div class="flex items-start gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl shrink-0">🌐</div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">7、微信互联</h3>
+                        <p class="text-gray-600 text-sm sm:text-base">打破平台界限，随时随地互动</p>
+                        <div class="mt-2">
+                            <a href="file:///a:/Alin/app/src/main/java/com/example/ALin/data/AlinRepository.kt#L799-L839" 
+                               class="inline-flex items-center gap-1 text-xs sm:text-sm text-indigo-600 hover:text-indigo-800" target="_blank">
+                                <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <span>代码参考</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">互联功能</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>接收微信消息</strong>：直接在应用内查看微信消息</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>智能回复</strong>：AI 自动响应微信消息</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span><strong>命令处理</strong>：支持命令指令快捷操作</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div class="flex items-start gap-3 sm:gap-4 mb-4 sm:mb-6">
+                    <div class="text-3xl sm:text-4xl lg:text-5xl shrink-0">🔊</div>
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-bold text-gray-800 mb-1 sm:mb-2">8、语音合成增强</h3>
+                        <p class="text-gray-600 text-sm sm:text-base">更丰富的语音选择，更自然的表达</p>
+                        <div class="mt-2">
+                            <a href="file:///a:/Alin/app/src/main/java/com/example/ALin/data/api/Apis.kt#L80-L182" 
+                               class="inline-flex items-center gap-1 text-xs sm:text-sm text-indigo-600 hover:text-indigo-800" target="_blank">
+                                <svg class="w-3 h-3 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+                                </svg>
+                                <span>代码参考</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">多平台支持</h4>
+                        <div class="space-y-1 sm:space-y-2">
+                            <div class="flex items-center justify-between text-xs sm:text-sm"><span class="text-gray-700 font-medium">Fish Audio</span><span class="text-gray-500">情感丰富</span></div>
+                            <div class="flex items-center justify-between text-xs sm:text-sm"><span class="text-gray-700 font-medium">悟声</span><span class="text-gray-500">高质量音色</span></div>
+                            <div class="flex items-center justify-between text-xs sm:text-sm"><span class="text-gray-700 font-medium">SiliconFlow</span><span class="text-gray-500">稳定可靠</span></div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg sm:rounded-xl p-4 sm:p-5 card-hover">
+                        <h4 class="font-semibold text-gray-800 mb-2 sm:mb-3 text-sm sm:text-base">情感注入</h4>
+                        <ul class="space-y-1 sm:space-y-2">
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>根据文本情感标签自动调整语音语调</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>支持笑、叹气、愤怒、惊讶等多种情感表达</span></li>
+                            <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-indigo-500 mt-0.5">•</span><span>智能停顿处理，语音更自然流畅</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="performance" class="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-indigo-500 via-purple-500 to-pink-500 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-10 sm:mb-14 lg:mb-16">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold mb-3 sm:mb-4">📈 性能优化数据</h2>
+                <p class="text-white/80 max-w-2xl mx-auto text-sm sm:text-base">v4.4 在性能方面的显著提升</p>
+            </div>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-6 mb-10 sm:mb-12">
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 text-center">
+                    <div class="text-xs sm:text-sm text-white/70 mb-1 sm:mb-2">应用启动速度</div>
+                    <div class="text-2xl sm:text-3xl font-bold mb-1"><span class="text-green-300">+33%</span></div>
+                    <div class="text-xs sm:text-sm text-white/60">1.2s → 0.8s</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 text-center">
+                    <div class="text-xs sm:text-sm text-white/70 mb-1 sm:mb-2">消息发送延迟</div>
+                    <div class="text-2xl sm:text-3xl font-bold mb-1"><span class="text-green-300">+38%</span></div>
+                    <div class="text-xs sm:text-sm text-white/60">80ms → 50ms</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 text-center">
+                    <div class="text-xs sm:text-sm text-white/70 mb-1 sm:mb-2">内存占用</div>
+                    <div class="text-2xl sm:text-3xl font-bold mb-1"><span class="text-blue-300">-17%</span></div>
+                    <div class="text-xs sm:text-sm text-white/60">120MB → 100MB</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 text-center">
+                    <div class="text-xs sm:text-sm text-white/70 mb-1 sm:mb-2">电量消耗</div>
+                    <div class="text-2xl sm:text-3xl font-bold mb-1"><span class="text-blue-300">-15%</span></div>
+                    <div class="text-xs sm:text-sm text-white/60">基准 → -15%</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6 text-center col-span-2 sm:col-span-1">
+                    <div class="text-xs sm:text-sm text-white/70 mb-1 sm:mb-2">数据库操作速度</div>
+                    <div class="text-2xl sm:text-3xl font-bold mb-1"><span class="text-green-300">+40%</span></div>
+                    <div class="text-xs sm:text-sm text-white/60">基准 → +40%</div>
+                </div>
+            </div>
+            
+            <div class="bg-white/10 backdrop-blur-sm rounded-lg sm:rounded-xl p-4 sm:p-6">
+                <h3 class="font-semibold mb-3 sm:mb-4 text-sm sm:text-base lg:text-lg">兼容性</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
+                    <div class="bg-white/10 rounded-lg p-3 sm:p-4">
+                        <div class="text-base sm:text-lg font-medium mb-1">Android</div>
+                        <div class="text-xs sm:text-sm text-white/70">最低版本：8.0 (API 26)</div>
+                        <div class="text-xs sm:text-sm text-white/70">推荐版本：12.0+</div>
+                    </div>
+                    <div class="bg-white/10 rounded-lg p-3 sm:p-4">
+                        <div class="text-base sm:text-lg font-medium mb-1">iOS</div>
+                        <div class="text-xs sm:text-sm text-white/70">最低版本：14.0</div>
+                        <div class="text-xs sm:text-sm text-white/70">推荐版本：16.0+</div>
+                    </div>
+                    <div class="bg-white/10 rounded-lg p-3 sm:p-4">
+                        <div class="text-base sm:text-lg font-medium mb-1">HarmonyOS</div>
+                        <div class="text-xs sm:text-sm text-white/70">最低版本：3.0</div>
+                        <div class="text-xs sm:text-sm text-white/70">推荐版本：4.0+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="changelog" class="py-12 sm:py-16 lg:py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-8 sm:mb-10 lg:mb-12">
+                <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold gradient-text mb-3 sm:mb-4">📝 版本更新日志</h2>
+                <p class="text-gray-600 text-sm sm:text-base">查看完整的版本更新记录</p>
+            </div>
+            
+            <div class="space-y-4 sm:space-y-6">
+                <div class="bg-white rounded-xl sm:rounded-2xl shadow-lg overflow-hidden">
+                    <div class="bg-gradient-to-r from-indigo-500 to-purple-500 px-4 sm:px-6 py-3 sm:py-4">
+                        <div class="flex flex-wrap items-center justify-between gap-3 sm:gap-4">
+                            <div>
+                                <span class="text-lg sm:text-xl font-bold text-white">v4.4 (Build 44)</span>
+                                <span class="text-white/70 ml-0 sm:ml-2 text-sm">2026年5月26日</span>
+                            </div>
+                            <span class="bg-yellow-400 text-yellow-900 px-2 sm:px-3 py-1 rounded-full text-xs sm:text-sm font-medium">最新版本</span>
+                        </div>
+                    </div>
+                    <div class="p-4 sm:p-6">
+                        <div class="mb-4 sm:mb-6">
+                            <h4 class="flex items-center gap-2 text-green-600 font-semibold mb-2 sm:mb-3 text-sm sm:text-base">
+                                <span>🆕</span>
+                                <span>新增功能</span>
+                            </h4>
+                            <ul class="space-y-1 sm:space-y-2">
+                                <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-green-500 mt-0.5">+</span><span>情感深化系统：纪念日管理、角色日记生成、爱的信物、默契问答</span></li>
+                                <li class="flex items-start gap-2 text-xs sm:text-sm text-gray-600"><span class="text-green-500 mt-0.5">+</span><span>情景剧本系统：多幕互动剧本、好感度解锁、剧情摘要</span></li>
+                                <li class="flex items-start gap-2

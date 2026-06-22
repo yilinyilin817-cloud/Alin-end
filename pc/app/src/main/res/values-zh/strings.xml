@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">ALin</string>
+
+    <!-- Main Screen -->
+    <string name="nav_home">对话</string>
+    <string name="nav_settings">我的</string>
+    <string name="title_home">智能助手</string>
+
+    <!-- Tools -->
+    <string name="tool_album">相册</string>
+    <string name="tool_file">文件</string>
+    <string name="tool_favorites">收藏</string>
+    <string name="tool_expression">表情</string>
+    <string name="tool_voice_call">语音通话</string>
+    <string name="tool_video_call">视频通话</string>
+    <string name="tool_web_search">联网搜索</string>
+    <string name="desc_back">返回</string>
+    <string name="desc_add_character">添加新角色</string>
+    <string name="empty_characters">暂无角色</string>
+    <string name="title_create_character">创建角色</string>
+    <string name="title_edit_character">编辑角色</string>
+    <string name="label_character_name">角色名称</string>
+    <string name="label_personality">性格 / 描述</string>
+    <string name="hint_personality">例如：一个热爱诗歌的得力助手</string>
+    <string name="label_system_prompt">系统提示词 (System Prompt)</string>
+    <string name="hint_system_prompt">你是一个乐于助人的 AI 助手…</string>
+    <string name="label_default_model_optional">默认模型 (可选)</string>
+    <string name="btn_save_character">保存角色</string>
+    <string name="label_select_provider">选择服务商</string>
+    <string name="label_service_provider">服务商</string>
+    <string name="label_select_model">选择模型</string>
+    <string name="label_model">模型</string>
+    <string name="desc_edit_character">编辑 %1$s</string>
+    <string name="desc_delete_character">删除 %1$s</string>
+
+    <!-- Provider Screens -->
+    <string name="title_providers">服务商</string>
+    <string name="desc_add_provider">添加新服务商</string>
+    <string name="empty_providers">暂无服务商</string>
+    <string name="desc_sync_models">同步 %1$s 的模型</string>
+    <string name="desc_delete_provider">删除 %1$s</string>
+    <string name="title_add_provider">添加服务商</string>
+    <string name="title_edit_provider">编辑服务商</string>
+    <string name="label_provider_name">服务商名称</string>
+    <string name="label_base_url">接口地址 (Base URL)</string>
+    <string name="hint_base_url">https://api.openai.com</string>
+    <string name="error_invalid_url">请输入有效的 URL (以 http:// 或 https:// 开头)</string>
+    <string name="label_api_key">API 密钥 (API Key)</string>
+    <string name="btn_save_provider">保存服务商</string>
+
+    <!-- Chat Screen -->
+    <string name="title_chat_default">对话</string>
+    <string name="hint_type_message">输入消息…</string>
+    <string name="desc_send_message">发送消息</string>
+
+    <!-- ViewModel Messages -->
+    <string name="msg_provider_saved">服务商已成功保存</string>
+    <string name="msg_models_synced">模型同步成功</string>
+    <string name="msg_sync_failed">同步模型失败：%1$s</string>
+    <string name="msg_save_error">保存服务商出错：%1$s</string>
+    <string name="msg_provider_deleted">服务商已删除</string>
+    <string name="msg_delete_error">删除服务商出错：%1$s</string>
+    <string name="label_auto_sync">自动同步模型</string>
+    <string name="hint_auto_sync">每次启动自动获取</string>
+    <string name="btn_test_connection">测试连接</string>
+    <string name="btn_manual_sync">手动同步</string>
+    <string name="label_llm_model">文字聊天大模型</string>
+    <string name="label_model_id_title">文字大模型 ID</string>
+</resources>
